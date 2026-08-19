@@ -30,3 +30,4 @@ Aqui está uma representação visual dos meus níveis de habilidade nas tecnolo
 | ![C#.NET](https://img.shields.io/badge/-C%23.NET-purple?style=flat-square&logo=c-sharp&logoColor=white)| ![Nível C#.NET](https://progress-bar.dev/50/) |
 | ![MySQL](https://img.shields.io/badge/-MySQL-blue?style=flat-square&logo=mysql&logoColor=white)| ![Nível MySQL](https://progress-bar.dev/50/) |
 | ![MongoDB](https://img.shields.io/badge/-MongoDB-green?style=flat-square&logo=mongodb&logoColor=white)| ![Nível MongoDB](https://progress-bar.dev/60/) |
+![html](https://rafaelfb344355.github.io/Certificados/Carrosel.html)
