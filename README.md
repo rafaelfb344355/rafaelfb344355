@@ -1,7 +1,7 @@
 <h1 align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/rafaelfb344355/rafaelfb344355/main/assets/capa-celular.svg">
-    <img src="assets/capa.svg" width="100%" alt="Rafael Farias Barreto, Analista Desenvolvedor de Sistemas na Minsait. Dynamics 365, Power Platform e .NET, com inteligência artificial aplicada a negócios.">
+    <img src="assets/capa.svg" width="100%" alt="Rafael Farias Barreto, Analista Desenvolvedor de Sistemas Pleno na Minsait. Dynamics 365, Power Platform e .NET. MBA em Ciência de Dados e Inteligência Artificial.">
   </picture>
 </h1>
 
@@ -10,6 +10,8 @@
   <a href="mailto:rafael344355@gmail.com"><img src="assets/botao-email.svg" height="44" alt="Enviar e-mail"></a>
   <a href="https://rafaelfb344355.github.io/adhub/"><img src="assets/botao-adhub.svg" height="44" alt="Conhecer o AdHub"></a>
 </p>
+
+<p align="center"><a href="#in-english">Read in English</a></p>
 
 ## Visão profissional
 
@@ -26,18 +28,21 @@ ajuda as pessoas a decidir melhor**. Para mim, essa união só faz sentido com *
 
 ## Como posso contribuir
 
-- **Sistemas corporativos:** desenvolvo plugins em C# e scripts em JavaScript para Dynamics 365, com Power Platform e Dataverse.
-- **Desenvolvimento e integração:** crio aplicações, APIs REST e integrações com C#, .NET, JavaScript, TypeScript e SQL Server.
+- **Dynamics 365 e Dataverse:** é o centro do meu trabalho. Desenvolvo plugins em C#, com regras de negócio no servidor, e JavaScript, para o comportamento das telas.
+- **Desenvolvimento e integração:** desenvolvo aplicações em .NET e JavaScript e integro sistemas por APIs REST. Também trabalho com TypeScript e SQL Server.
 - **Dados e inteligência artificial:** em projetos próprios e acadêmicos, analiso dados e aplico modelos com Python, pandas e scikit-learn.
 
 ## Trajetória
 
-| Período | Experiência e formação |
-| --- | --- |
-| Desde jul. de 2026 | **Analista Desenvolvedor de Sistemas Pleno**, Minsait |
-| Fev. de 2025 a jul. de 2026 | **Trainee de Sistemas**, Minsait: .NET, JavaScript, customizações e integrações no Dynamics 365 |
-| Desde nov. de 2025 | **MBA em Ciência de Dados e Inteligência Artificial** (conclusão prevista para jan. de 2027), Centro Universitário Senac |
-| 2022 a 2024 | **Tecnólogo em Análise e Desenvolvimento de Sistemas**, Faculdade Senac Pernambuco |
+**Experiência na Minsait**
+
+- **Analista Desenvolvedor de Sistemas Pleno**, desde julho de 2026: plugins em C# e JavaScript para Dynamics 365.
+- **Trainee de Sistemas**, de fevereiro de 2025 a julho de 2026: .NET, JavaScript, customizações e integrações no Dynamics 365.
+
+**Formação**
+
+- **MBA em Ciência de Dados e Inteligência Artificial**, Centro Universitário Senac, com conclusão prevista para janeiro de 2027.
+- **Tecnólogo em Análise e Desenvolvimento de Sistemas**, Faculdade Senac Pernambuco, de 2022 a 2024.
 
 **Certificações Microsoft:** Power Platform Fundamentals (PL-900) e Azure Fundamentals (AZ-900).
 
@@ -45,12 +50,17 @@ ajuda as pessoas a decidir melhor**. Para mim, essa união só faz sentido com *
 
 ### AdHub: decisões de mídia explicadas
 
-<a href="https://rafaelfb344355.github.io/adhub/"><img src="assets/adhub-visao-geral.png" width="100%" alt="Tela do AdHub com a recomendação de realocar a verba das campanhas de pior retorno, o motivo e os indicadores de uma loja fictícia"></a>
+<a href="https://rafaelfb344355.github.io/adhub/"><img src="assets/adhub-recomendacao.png" width="100%" alt="Recomendação do AdHub: realocar a verba das campanhas de pior retorno, com a situação, o motivo e a ação sugerida"></a>
+
+<sub>Tela com dados fictícios de demonstração.</sub>
 
 Trabalho de Conclusão de Curso do MBA no Senac, em andamento, **desenvolvido em equipe** por Ana Clara, Higor Cabral,
 João Barreto, Maria do Carmo e Rafael Farias Barreto. O AdHub reúne relatórios de
 anúncios de várias plataformas, calcula os indicadores do mesmo jeito para todas e recomenda escalar, manter, otimizar
 ou pausar cada campanha, mostrando o motivo.
+
+- **Decisão explicável:** a recomendação vem de [regras que mostram os fatores](https://github.com/rafaelfb344355/adhub/blob/main/machine_learning/classification.py), não de um modelo opaco.
+- **IA com verificação:** os números citados pelo agente são [conferidos com os dados](https://github.com/rafaelfb344355/adhub/blob/main/ai/guardrails.py), e o que não bate é sinalizado.
 
 Python, Flask, pandas, scikit-learn e PostgreSQL. [Conheça o projeto](https://rafaelfb344355.github.io/adhub/) ou [veja o código](https://github.com/rafaelfb344355/adhub).
 
@@ -62,9 +72,10 @@ React Native, Expo e Supabase. [Abra o aplicativo](https://rafaelfb344355.github
 
 ## In English
 
-**Rafael Farias Barreto** is a **Systems Analyst and Developer at Minsait**, based in Recife, Brazil, working remotely.
-He builds enterprise solutions with **Microsoft Dynamics 365, Power Platform, Dataverse and C#/.NET**, and applies
-**Python, data science and artificial intelligence** in personal and academic projects. He is pursuing an MBA in
+**Rafael Farias Barreto** is a **mid-level Systems Analyst and Developer at Minsait**, based in Recife, Brazil, working
+remotely. He develops **C# plugins and JavaScript customizations for Microsoft Dynamics 365**, working with
+**Power Platform, Dataverse and .NET**. In personal and academic projects, he applies **Python, data science and
+artificial intelligence**. He is pursuing an MBA in
 Data Science and Artificial Intelligence at Senac (expected January 2027) and is certified in Microsoft
 Power Platform Fundamentals (PL-900) and Azure Fundamentals (AZ-900).
 
@@ -72,5 +83,5 @@ Languages: Portuguese (native), English (basic to intermediate).
 
 ---
 
-Trabalha com Dynamics 365, Power Platform ou IA aplicada a sistemas de empresas?
-**[Vamos conversar no LinkedIn](https://www.linkedin.com/in/rafael-rfb).**
+Quer conversar sobre Dynamics 365, Power Platform, .NET ou IA aplicada a sistemas de empresas?
+**Fale comigo no [LinkedIn](https://www.linkedin.com/in/rafael-rfb) ou por [e-mail](mailto:rafael344355@gmail.com).**
