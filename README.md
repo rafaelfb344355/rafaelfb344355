@@ -20,7 +20,7 @@ do mesmo jeito para todas e sugere escalar, manter, otimizar ou pausar cada camp
 
 **Tecnologias:** Python, Flask, PostgreSQL, pandas, scikit-learn e statsmodels.
 
-[Código](https://github.com/rafaelfb344355/adhub) · [Apresentação](https://rafaelfb344355.github.io/adhub/) · [Demonstração](https://adhub-ormg.onrender.com) (o primeiro acesso pode levar cerca de 1 minuto)
+[Código](https://github.com/rafaelfb344355/adhub) · [Apresentação](https://rafaelfb344355.github.io/adhub/)
 
 ## Também no ar: Vôlei em Grupo
 
