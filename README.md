@@ -12,9 +12,9 @@ diferente de cada plataforma. O AdHub, meu TCC no Senac, junta essas planilhas, 
 do mesmo jeito para todas e sugere escalar, manter, otimizar ou pausar cada campanha, explicando o motivo.
 
 - **Dados:** importa CSV e Excel em português e inglês e informa quais linhas descartou e por quê.
-- **Modelos:** classificação, detecção de anomalias e previsão, avaliadas em uma
-  [base fictícia com três problemas plantados](https://github.com/rafaelfb344355/adhub/blob/main/sample_data/GABARITO_DEMO.md).
-  O resultado publicado inclui o que o detector não encontrou.
+- **Modelos:** previsão, classificação e detecção de anomalias. As duas últimas foram avaliadas em uma
+  [base fictícia com três problemas plantados](https://github.com/rafaelfb344355/adhub/blob/main/sample_data/GABARITO_DEMO.md),
+  e o resultado publicado inclui o que o detector não encontrou.
 - **Agente de IA:** responde perguntas sobre as campanhas e confere se os números citados existem nos dados.
 - **Engenharia:** dados isolados por workspace, migrações de banco e testes automatizados a cada push.
 
