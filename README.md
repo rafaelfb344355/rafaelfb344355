@@ -1,6 +1,6 @@
 <h1 align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/capa-celular.svg">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/rafaelfb344355/rafaelfb344355/main/assets/capa-celular.svg">
     <img src="assets/capa.svg" width="100%" alt="Rafael Farias Barreto, Analista Desenvolvedor de Sistemas na Minsait. Dynamics 365, Power Platform e .NET, com inteligência artificial aplicada a negócios.">
   </picture>
 </h1>
