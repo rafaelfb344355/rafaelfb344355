@@ -25,7 +25,7 @@ ajuda as pessoas a decidir melhor**. É nessa direção que estudo e construo me
 
 ## Como posso contribuir
 
-- **Sistemas corporativos:** customizo o Dynamics 365 e automatizo processos de negócio com Power Platform e Dataverse.
+- **Sistemas corporativos:** desenvolvo plugins em C# e scripts em JavaScript para Dynamics 365, com Power Platform e Dataverse.
 - **Desenvolvimento e integração:** crio aplicações, APIs REST e integrações com C#, .NET, JavaScript, TypeScript e SQL Server.
 - **Dados e inteligência artificial:** em projetos próprios e acadêmicos, analiso dados e aplico modelos com Python, pandas e scikit-learn.
 
@@ -35,7 +35,7 @@ ajuda as pessoas a decidir melhor**. É nessa direção que estudo e construo me
 | --- | --- |
 | Desde jul. de 2026 | **Analista Desenvolvedor de Sistemas Pleno**, Minsait |
 | Fev. de 2025 a jul. de 2026 | **Trainee de Sistemas**, Minsait: .NET, JavaScript, customizações e integrações no Dynamics 365 |
-| Início em nov. de 2025 | **MBA em Ciência de Dados e Inteligência Artificial**, Centro Universitário Senac |
+| Desde nov. de 2025 | **MBA em Ciência de Dados e Inteligência Artificial** (em andamento), Centro Universitário Senac |
 | 2022 a 2024 | **Tecnólogo em Análise e Desenvolvimento de Sistemas**, Faculdade Senac Pernambuco |
 
 **Certificações Microsoft:** Power Platform Fundamentals (PL-900) e Azure Fundamentals (AZ-900).
@@ -46,7 +46,8 @@ ajuda as pessoas a decidir melhor**. É nessa direção que estudo e construo me
 
 <a href="https://rafaelfb344355.github.io/adhub/"><img src="assets/adhub-visao-geral.png" width="100%" alt="Tela do AdHub com a recomendação de realocar a verba das campanhas de pior retorno, o motivo e os indicadores de uma loja fictícia"></a>
 
-Trabalho de Conclusão de Curso no Senac, **desenvolvido em equipe com outros alunos**. O AdHub reúne relatórios de
+Trabalho de Conclusão de Curso do MBA no Senac, em andamento, **desenvolvido em equipe** por Ana Clara, Higor Cabral,
+João Barreto, Maria do Carmo e Rafael Farias Barreto. O AdHub reúne relatórios de
 anúncios de várias plataformas, calcula os indicadores do mesmo jeito para todas e recomenda escalar, manter, otimizar
 ou pausar cada campanha, mostrando o motivo.
 
@@ -62,7 +63,8 @@ React Native, Expo e Supabase. [Abra o aplicativo](https://rafaelfb344355.github
 
 **Rafael Farias Barreto** is a **Systems Analyst and Developer at Minsait**, based in Recife, Brazil, working remotely.
 He builds enterprise solutions with **Microsoft Dynamics 365, Power Platform, Dataverse and C#/.NET**, and applies
-**Python, data science and artificial intelligence** in personal and academic projects. He is certified in Microsoft
+**Python, data science and artificial intelligence** in personal and academic projects. He is pursuing an MBA in
+Data Science and Artificial Intelligence at Senac and is certified in Microsoft
 Power Platform Fundamentals (PL-900) and Azure Fundamentals (AZ-900).
 
 Languages: Portuguese (native), English (basic to intermediate).
