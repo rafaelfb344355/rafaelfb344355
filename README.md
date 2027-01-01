@@ -21,7 +21,8 @@ Participo da análise técnica à sustentação em produção. Por isso, penso e
 quem vai mantê-lo depois da entrega.
 
 O que me move é unir dois mundos: **os sistemas em que as empresas já trabalham** e **a inteligência artificial que
-ajuda as pessoas a decidir melhor**. É nessa direção que estudo e construo meus projetos.
+ajuda as pessoas a decidir melhor**. Para mim, essa união só faz sentido com **segurança da informação** e respeito à
+**LGPD**, a Lei Geral de Proteção de Dados, temas que acompanho de perto.
 
 ## Como posso contribuir
 
@@ -35,7 +36,7 @@ ajuda as pessoas a decidir melhor**. É nessa direção que estudo e construo me
 | --- | --- |
 | Desde jul. de 2026 | **Analista Desenvolvedor de Sistemas Pleno**, Minsait |
 | Fev. de 2025 a jul. de 2026 | **Trainee de Sistemas**, Minsait: .NET, JavaScript, customizações e integrações no Dynamics 365 |
-| Desde nov. de 2025 | **MBA em Ciência de Dados e Inteligência Artificial** (em andamento), Centro Universitário Senac |
+| Desde nov. de 2025 | **MBA em Ciência de Dados e Inteligência Artificial** (conclusão prevista para jan. de 2027), Centro Universitário Senac |
 | 2022 a 2024 | **Tecnólogo em Análise e Desenvolvimento de Sistemas**, Faculdade Senac Pernambuco |
 
 **Certificações Microsoft:** Power Platform Fundamentals (PL-900) e Azure Fundamentals (AZ-900).
@@ -64,7 +65,7 @@ React Native, Expo e Supabase. [Abra o aplicativo](https://rafaelfb344355.github
 **Rafael Farias Barreto** is a **Systems Analyst and Developer at Minsait**, based in Recife, Brazil, working remotely.
 He builds enterprise solutions with **Microsoft Dynamics 365, Power Platform, Dataverse and C#/.NET**, and applies
 **Python, data science and artificial intelligence** in personal and academic projects. He is pursuing an MBA in
-Data Science and Artificial Intelligence at Senac and is certified in Microsoft
+Data Science and Artificial Intelligence at Senac (expected January 2027) and is certified in Microsoft
 Power Platform Fundamentals (PL-900) and Azure Fundamentals (AZ-900).
 
 Languages: Portuguese (native), English (basic to intermediate).
